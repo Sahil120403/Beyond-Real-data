@@ -1,0 +1,406 @@
+{
+    "tables": {
+        "medical_tabular_data": {
+            "columns": {
+                "abdominal_pain": {
+                    "sdtype": "categorical"
+                },
+                "abnormal_menstruation": {
+                    "sdtype": "categorical"
+                },
+                "acidity": {
+                    "sdtype": "categorical"
+                },
+                "acute_liver_failure": {
+                    "sdtype": "categorical"
+                },
+                "altered_sensorium": {
+                    "sdtype": "categorical"
+                },
+                "anxiety": {
+                    "sdtype": "categorical"
+                },
+                "back_pain": {
+                    "sdtype": "categorical"
+                },
+                "belly_pain": {
+                    "sdtype": "categorical"
+                },
+                "blackheads": {
+                    "sdtype": "categorical"
+                },
+                "bladder_discomfort": {
+                    "sdtype": "categorical"
+                },
+                "blister": {
+                    "sdtype": "categorical"
+                },
+                "blood_in_sputum": {
+                    "sdtype": "categorical"
+                },
+                "bloody_stool": {
+                    "sdtype": "categorical"
+                },
+                "blurred_and_distorted_vision": {
+                    "sdtype": "categorical"
+                },
+                "breathlessness": {
+                    "sdtype": "categorical"
+                },
+                "brittle_nails": {
+                    "sdtype": "categorical"
+                },
+                "bruising": {
+                    "sdtype": "categorical"
+                },
+                "burning_micturition": {
+                    "sdtype": "categorical"
+                },
+                "chest_pain": {
+                    "sdtype": "categorical"
+                },
+                "chills": {
+                    "sdtype": "categorical"
+                },
+                "cold_hands_and_feets": {
+                    "sdtype": "categorical"
+                },
+                "coma": {
+                    "sdtype": "categorical"
+                },
+                "congestion": {
+                    "sdtype": "categorical"
+                },
+                "constipation": {
+                    "sdtype": "categorical"
+                },
+                "continuous_feel_of_urine": {
+                    "sdtype": "categorical"
+                },
+                "continuous_sneezing": {
+                    "sdtype": "categorical"
+                },
+                "cough": {
+                    "sdtype": "categorical"
+                },
+                "cramps": {
+                    "sdtype": "categorical"
+                },
+                "dark_urine": {
+                    "sdtype": "categorical"
+                },
+                "dehydration": {
+                    "sdtype": "categorical"
+                },
+                "depression": {
+                    "sdtype": "categorical"
+                },
+                "diarrhoea": {
+                    "sdtype": "categorical"
+                },
+                "dischromic _patches": {
+                    "sdtype": "categorical"
+                },
+                "distention_of_abdomen": {
+                    "sdtype": "categorical"
+                },
+                "dizziness": {
+                    "sdtype": "categorical"
+                },
+                "drying_and_tingling_lips": {
+                    "sdtype": "categorical"
+                },
+                "enlarged_thyroid": {
+                    "sdtype": "categorical"
+                },
+                "excessive_hunger": {
+                    "sdtype": "categorical"
+                },
+                "extra_marital_contacts": {
+                    "sdtype": "categorical"
+                },
+                "family_history": {
+                    "sdtype": "categorical"
+                },
+                "fast_heart_rate": {
+                    "sdtype": "categorical"
+                },
+                "fatigue": {
+                    "sdtype": "categorical"
+                },
+                "fluid_overload": {
+                    "sdtype": "categorical"
+                },
+                "foul_smell_of urine": {
+                    "sdtype": "categorical"
+                },
+                "headache": {
+                    "sdtype": "categorical"
+                },
+                "high_fever": {
+                    "sdtype": "categorical"
+                },
+                "hip_joint_pain": {
+                    "sdtype": "categorical"
+                },
+                "history_of_alcohol_consumption": {
+                    "sdtype": "categorical"
+                },
+                "increased_appetite": {
+                    "sdtype": "categorical"
+                },
+                "indigestion": {
+                    "sdtype": "categorical"
+                },
+                "inflammatory_nails": {
+                    "sdtype": "categorical"
+                },
+                "internal_itching": {
+                    "sdtype": "categorical"
+                },
+                "irregular_sugar_level": {
+                    "sdtype": "categorical"
+                },
+                "irritability": {
+                    "sdtype": "categorical"
+                },
+                "irritation_in_anus": {
+                    "sdtype": "categorical"
+                },
+                "itching": {
+                    "sdtype": "categorical"
+                },
+                "joint_pain": {
+                    "sdtype": "categorical"
+                },
+                "knee_pain": {
+                    "sdtype": "categorical"
+                },
+                "lack_of_concentration": {
+                    "sdtype": "categorical"
+                },
+                "lethargy": {
+                    "sdtype": "categorical"
+                },
+                "loss_of_appetite": {
+                    "sdtype": "categorical"
+                },
+                "loss_of_balance": {
+                    "sdtype": "categorical"
+                },
+                "loss_of_smell": {
+                    "sdtype": "categorical"
+                },
+                "malaise": {
+                    "sdtype": "categorical"
+                },
+                "mild_fever": {
+                    "sdtype": "categorical"
+                },
+                "mood_swings": {
+                    "sdtype": "categorical"
+                },
+                "movement_stiffness": {
+                    "sdtype": "categorical"
+                },
+                "mucoid_sputum": {
+                    "sdtype": "categorical"
+                },
+                "muscle_pain": {
+                    "sdtype": "categorical"
+                },
+                "muscle_wasting": {
+                    "sdtype": "categorical"
+                },
+                "muscle_weakness": {
+                    "sdtype": "categorical"
+                },
+                "nausea": {
+                    "sdtype": "categorical"
+                },
+                "neck_pain": {
+                    "sdtype": "categorical"
+                },
+                "nodal_skin_eruptions": {
+                    "sdtype": "categorical"
+                },
+                "obesity": {
+                    "sdtype": "categorical"
+                },
+                "pain_behind_the_eyes": {
+                    "sdtype": "categorical"
+                },
+                "pain_during_bowel_movements": {
+                    "sdtype": "categorical"
+                },
+                "pain_in_anal_region": {
+                    "sdtype": "categorical"
+                },
+                "painful_walking": {
+                    "sdtype": "categorical"
+                },
+                "palpitations": {
+                    "sdtype": "categorical"
+                },
+                "passage_of_gases": {
+                    "sdtype": "categorical"
+                },
+                "patches_in_throat": {
+                    "sdtype": "categorical"
+                },
+                "phlegm": {
+                    "sdtype": "categorical"
+                },
+                "polyuria": {
+                    "sdtype": "categorical"
+                },
+                "prominent_veins_on_calf": {
+                    "sdtype": "categorical"
+                },
+                "puffy_face_and_eyes": {
+                    "sdtype": "categorical"
+                },
+                "pus_filled_pimples": {
+                    "sdtype": "categorical"
+                },
+                "receiving_blood_transfusion": {
+                    "sdtype": "categorical"
+                },
+                "receiving_unsterile_injections": {
+                    "sdtype": "categorical"
+                },
+                "red_sore_around_nose": {
+                    "sdtype": "categorical"
+                },
+                "red_spots_over_body": {
+                    "sdtype": "categorical"
+                },
+                "redness_of_eyes": {
+                    "sdtype": "categorical"
+                },
+                "restlessness": {
+                    "sdtype": "categorical"
+                },
+                "runny_nose": {
+                    "sdtype": "categorical"
+                },
+                "rusty_sputum": {
+                    "sdtype": "categorical"
+                },
+                "scurring": {
+                    "sdtype": "categorical"
+                },
+                "shivering": {
+                    "sdtype": "categorical"
+                },
+                "silver_like_dusting": {
+                    "sdtype": "categorical"
+                },
+                "sinus_pressure": {
+                    "sdtype": "categorical"
+                },
+                "skin_peeling": {
+                    "sdtype": "categorical"
+                },
+                "skin_rash": {
+                    "sdtype": "categorical"
+                },
+                "slurred_speech": {
+                    "sdtype": "categorical"
+                },
+                "small_dents_in_nails": {
+                    "sdtype": "categorical"
+                },
+                "spinning_movements": {
+                    "sdtype": "categorical"
+                },
+                "spotting_ urination": {
+                    "sdtype": "categorical"
+                },
+                "stiff_neck": {
+                    "sdtype": "categorical"
+                },
+                "stomach_bleeding": {
+                    "sdtype": "categorical"
+                },
+                "stomach_pain": {
+                    "sdtype": "categorical"
+                },
+                "sunken_eyes": {
+                    "sdtype": "categorical"
+                },
+                "sweating": {
+                    "sdtype": "categorical"
+                },
+                "swelled_lymph_nodes": {
+                    "sdtype": "categorical"
+                },
+                "swelling_joints": {
+                    "sdtype": "categorical"
+                },
+                "swelling_of_stomach": {
+                    "sdtype": "categorical"
+                },
+                "swollen_blood_vessels": {
+                    "sdtype": "categorical"
+                },
+                "swollen_extremeties": {
+                    "sdtype": "categorical"
+                },
+                "swollen_legs": {
+                    "sdtype": "categorical"
+                },
+                "throat_irritation": {
+                    "sdtype": "categorical"
+                },
+                "toxic_look_(typhos)": {
+                    "sdtype": "categorical"
+                },
+                "ulcers_on_tongue": {
+                    "sdtype": "categorical"
+                },
+                "unsteadiness": {
+                    "sdtype": "categorical"
+                },
+                "visual_disturbances": {
+                    "sdtype": "categorical"
+                },
+                "vomiting": {
+                    "sdtype": "categorical"
+                },
+                "watering_from_eyes": {
+                    "sdtype": "categorical"
+                },
+                "weakness_in_limbs": {
+                    "sdtype": "categorical"
+                },
+                "weakness_of_one_body_side": {
+                    "sdtype": "categorical"
+                },
+                "weight_gain": {
+                    "sdtype": "categorical"
+                },
+                "weight_loss": {
+                    "sdtype": "categorical"
+                },
+                "yellow_crust_ooze": {
+                    "sdtype": "categorical"
+                },
+                "yellow_urine": {
+                    "sdtype": "categorical"
+                },
+                "yellowing_of_eyes": {
+                    "sdtype": "categorical"
+                },
+                "yellowish_skin": {
+                    "sdtype": "categorical"
+                },
+                "prognosis": {
+                    "sdtype": "categorical"
+                }
+            }
+        }
+    },
+    "relationships": [],
+    "METADATA_SPEC_VERSION": "V1"
+}

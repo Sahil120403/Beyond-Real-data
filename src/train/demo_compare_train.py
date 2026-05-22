@@ -1,0 +1,34 @@
+import pandas as pd
+from sklearn.model_selection import train_test_split
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.metrics import accuracy_score
+
+def train_one(df, label):
+    X = df.drop(columns=["prognosis"])
+    y = df["prognosis"]
+
+    X_train, X_test, y_train, y_test = train_test_split(
+        X, y, test_size=0.2, random_state=42, stratify=y
+    )
+
+    model = RandomForestClassifier(n_estimators=100, random_state=42)
+    model.fit(X_train, y_train)
+    preds = model.predict(X_test)
+    acc = accuracy_score(y_test, preds)
+
+    print(f"\n{label} accuracy: {acc}")
+    return acc
+
+def main():
+    original_df = pd.read_csv("data/processed/binary_dataset.csv")
+    synthetic_df = pd.read_csv("data/synthetic/synthetic_dataset.csv")
+
+    print("\n=== MODEL COMPARISON ===")
+    print("Original dataset rows:", len(original_df))
+    print("Synthetic dataset rows:", len(synthetic_df))
+
+    train_one(original_df, "Original")
+    train_one(synthetic_df, "Synthetic")
+
+if __name__ == "__main__":
+    main()
